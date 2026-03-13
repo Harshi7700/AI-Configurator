@@ -1,0 +1,47 @@
+{
+  "rules": [
+    {
+      "feature_group": "BodyMaterial-Bearingmaterial",
+      "conditions": [
+        {
+          "body_material": [ "QC" ],
+          "bearing_material": {
+            "allowed": [ "SR", "SN", "ZZ" ],
+            "excluded": [ "SA", "AR" ],
+            "default": [ "RA" ]
+          }
+        },
+        {
+          "body_material": [ "CA", "SE" ],
+          "bearing_material": {
+            "allowed": [ "SR", "RA", "SA", "AR", "ZZ" ],
+            "default": [ "SN" ]
+          }
+        },
+        {
+          "body_material": [ "U2", "V1", "U5", "V5", "HA", "M3" ],
+          "bearing_material": {
+            "allowed": [ "ZZ" ],
+            "excluded": [ "SR", "SN", "SA", "AR" ],
+            "default": [ "RA" ]
+          }
+        },
+        {
+          "body_material": [ "SS", "SL", "CC" ],
+          "bearing_material": {
+            "allowed": [ "SR", "RA", "SA", "ZZ" ],
+            "excluded": [ "AR" ],
+            "default": [ "SN" ]
+          }
+        },
+        {
+          "body_material": [ "ZZ" ],
+          "bearing_material": {
+            "allowed": [ "SR", "RA", "SN", "SA", "ZZ" ],
+            "excluded": [ "AR" ]
+          }
+        }
+      ]
+    }
+  ]
+}

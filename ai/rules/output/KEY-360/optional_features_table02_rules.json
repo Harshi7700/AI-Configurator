@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "feature_group": "Sealing-CleaningProcedure",
+      "conditions": [
+        {
+          "sealing": [ "OXY", "BAM" ],
+          "cleaning_procedure": {
+            "excluded": [ "SFR", "CLE", "CLL" ]
+          }
+        }
+      ]
+    }
+  ]
+}

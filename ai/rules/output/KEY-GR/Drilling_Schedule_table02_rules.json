@@ -1,0 +1,49 @@
+{
+  "rules": [
+    {
+      "feature_group": "DrillingSchedule-Region",
+      "conditions": [
+        {
+          "drilling_schedule": [ "P1", "P2", "P3", "PB", "C2", "J1", "J3", "M1", "ZZ" ],
+          "region": {
+            "allowed": [ "North America", "Europe", "Singapore", "China" ]
+          }
+        },
+        {
+          "drilling_schedule": [ "P4" ],
+          "region": {
+            "excluded": [ "North America", "Europe", "Singapore", "China" ]
+          }
+        },
+        {
+          "drilling_schedule": [ "A1" ],
+          "region": {
+            "allowed": [ "Europe" ],
+            "default": [ "North America", "Singapore", "China" ]
+          }
+        },
+        {
+          "drilling_schedule": [ "AE", "AD", "DE", "JM", "B2", "M3", "M6" ],
+          "region": {
+            "allowed": [ "North America", "Singapore", "China" ],
+            "excluded": [ "Europe" ]
+          }
+        },
+        {
+          "drilling_schedule": [ "M2", "MJ" ],
+          "region": {
+            "allowed": [ "Europe" ],
+            "excluded": [ "North America", "Singapore", "China" ]
+          }
+        },
+        {
+          "drilling_schedule": [ "MB" ],
+          "region": {
+            "allowed": [ "Europe", "Singapore" ],
+            "excluded": [ "North America", "China" ]
+          }
+        }
+      ]
+    }
+  ]
+}

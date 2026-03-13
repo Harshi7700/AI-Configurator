@@ -1,0 +1,31 @@
+[
+  {
+    "model": "CMF100M",
+    "feature_group": "approvals",
+    "conditions": [
+      {}
+    ],
+    "allowed": [
+      "2",
+      "3",
+      "4",
+      "6",
+      "7",
+      "A",
+      "C",
+      "G",
+      "I",
+      "M",
+      "N",
+      "P",
+      "S",
+      "T",
+      "V",
+      "Z"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": null,
+    "eto": []
+  }
+]

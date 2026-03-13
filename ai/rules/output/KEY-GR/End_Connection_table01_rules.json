@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "feature_group": "EndConnection-BodyMaterial",
+      "conditions": [
+        {
+          "end_connection": [ "W0", "L0" ],
+          "body_material": {
+            "allowed": [ "D1", "D2", "D3", "CQ", "SQ" ]
+          }
+        },
+        {
+          "end_connection": [ "F0" ],
+          "body_material": {
+            "allowed": [ "D1", "D3", "CQ", "SQ" ],
+            "excluded": [ "D2" ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "model": "G025M",
+    "feature_group": "case_options",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "P"
+        ]
+      }
+    ],
+    "allowed": [
+      "C",
+      "D"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "C",
+    "eto": []
+  },
+  {
+    "model": "G025M",
+    "feature_group": "case_options",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "M",
+          "I"
+        ]
+      }
+    ],
+    "allowed": [
+      "C",
+      "D"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "C",
+    "eto": []
+  }
+]

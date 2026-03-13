@@ -1,0 +1,95 @@
+{
+  "rules": [
+    {
+      "feature_group": "BodyMaterial-BallDiscGateMaterial",
+      "conditions": [
+        {
+          "body_material": [ "QC" ],
+          "ball_disc_gate_material": {
+            "allowed": [ "S01", "H00", "S41", "M30", "M31", "S40", "S00", "ZZZ" ],
+            "excluded": [ "U00", "U01", "V00", "V01", "S30" ],
+            "default": [ "Q00" ]
+          }
+        },
+        {
+          "body_material": [ "CA" ],
+          "ball_disc_gate_material": {
+            "allowed": [ "Q00", "U00", "U01", "S01", "V00", "V01", "H00", "S41", "M30", "M31", "S40", "ZZZ" ],
+            "excluded": [ "S30" ],
+            "default": [ "S00" ]
+          }
+        },
+        {
+          "body_material": [ "U2", "U5" ],
+          "ball_disc_gate_material": {
+            "allowed": [ "U01", "V00", "V01", "H00", "ZZZ" ],
+            "excluded": [ "Q00", "S01", "S41", "M30", "M31", "S40", "S00", "S30" ],
+            "default": [ "U00" ]
+          }
+        },
+        {
+          "body_material": [ "V1", "V5" ],
+          "ball_disc_gate_material": {
+            "allowed": [ "V01", "H00", "ZZZ" ],
+            "excluded": [ "Q00", "U00", "U01", "S01", "S41", "M30", "M31", "S40", "S00", "S30" ],
+            "default": [ "V00" ]
+          }
+        },
+        {
+          "body_material": [ "SS" ],
+          "ball_disc_gate_material": {
+            "allowed": [ "Q00", "S01", "H00", "S41", "M30", "M31", "S40", "S00", "ZZZ" ],
+            "excluded": [ "U00", "U01", "V00", "V01" ],
+            "default": [ "S30" ]
+          }
+        },
+        {
+          "body_material": [ "HA" ],
+          "ball_disc_gate_material": {
+            "allowed": [ "ZZZ" ],
+            "excluded": [ "Q00", "U00", "U01", "S01", "V00", "V01", "S41", "M30", "M31", "S40", "S00", "S30" ],
+            "default": [ "H00" ]
+          }
+        },
+        {
+          "body_material": [ "SL" ],
+          "ball_disc_gate_material": {
+            "allowed": [ "Q00", "S01", "H00", "S41", "M30", "M31", "S00", "ZZZ" ],
+            "excluded": [ "U00", "U01", "V00", "V01", "S30" ],
+            "default": [ "S40" ]
+          }
+        },
+        {
+          "body_material": [ "CC" ],
+          "ball_disc_gate_material": {
+            "allowed": [ "Q00", "U01", "S01", "V00", "V01", "H00", "S41", "M30", "M31", "S40", "ZZZ" ],
+            "excluded": [ "U00", "S30" ],
+            "default": [ "S00" ]
+          }
+        },
+        {
+          "body_material": [ "M3" ],
+          "ball_disc_gate_material": {
+            "allowed": [ "Q00", "U00", "U01", "S01", "V00", "V01", "H00", "S41", "M31", "S40", "S00", "ZZZ" ],
+            "excluded": [ "S30" ],
+            "default": [ "M30" ]
+          }
+        },
+        {
+          "body_material": [ "SE" ],
+          "ball_disc_gate_material": {
+            "allowed": [ "Q00", "S01", "H00", "S41", "M30", "M31", "S40", "ZZZ" ],
+            "excluded": [ "U00", "U01", "V00", "V01", "S30" ],
+            "default": [ "S00" ]
+          }
+        },
+        {
+          "body_material": [ "ZZ" ],
+          "ball_disc_gate_material": {
+            "allowed": [ "Q00", "U00", "U01", "S01", "V00", "V01", "H00", "S41", "M30", "M31", "S40", "S00", "S30", "ZZZ" ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "feature_group": "BodyMaterial-CleaningProcedure",
+      "conditions": [
+        {
+          "body_material": [ "QC", "CA", "U2", "V1", "U5", "V5", "SS", "CC" ],
+          "cleaning_procedure": {
+            "allowed": [ "SFR", "CLE", "CLZ" ],
+            "excluded": [ "CLF" ]
+          }
+        },
+        {
+          "body_material": [ "HA", "SJ", "M3", "SE", "ZZ" ],
+          "cleaning_procedure": {
+            "allowed": [ "SFR", "CLF", "CLE", "CLZ" ]
+          }
+        }
+      ]
+    }
+  ]
+}

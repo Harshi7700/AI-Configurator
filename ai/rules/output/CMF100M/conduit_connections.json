@@ -1,0 +1,28 @@
+[
+  {
+    "model": "CMF100M",
+    "feature_group": "conduit_connections",
+    "conditions": [
+      {}
+    ],
+    "allowed": [
+      "A",
+      "B",
+      "E",
+      "F",
+      "G",
+      "H",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": null,
+    "eto": []
+  }
+]

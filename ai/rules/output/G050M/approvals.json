@@ -1,0 +1,127 @@
+[
+  {
+    "model": "G050M",
+    "feature_group": "approvals",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "M",
+          "I"
+        ]
+      }
+    ],
+    "allowed": [
+      "51",
+      "53",
+      "B1",
+      "B3",
+      "K1",
+      "K3",
+      "MM",
+      "MN",
+      "P1",
+      "P3",
+      "R1",
+      "R3",
+      "T1",
+      "T3"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "51",
+    "eto": []
+  },
+  {
+    "model": "G050M",
+    "feature_group": "approvals",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "M"
+        ]
+      }
+    ],
+    "allowed": [
+      "51",
+      "53",
+      "B1",
+      "B3",
+      "K1",
+      "K3",
+      "MM",
+      "MN",
+      "P1",
+      "P3",
+      "R1",
+      "R3",
+      "T1",
+      "T3"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "P1",
+    "eto": []
+  },
+  {
+    "model": "G050M",
+    "feature_group": "approvals",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "P"
+        ]
+      }
+    ],
+    "allowed": [
+      "51",
+      "53",
+      "B1",
+      "B3",
+      "K1",
+      "K3",
+      "MM",
+      "MN",
+      "P1",
+      "P3",
+      "R1",
+      "R3",
+      "T1",
+      "T3"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "53",
+    "eto": []
+  },
+  {
+    "model": "G050M",
+    "feature_group": "approvals",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "I"
+        ]
+      }
+    ],
+    "allowed": [
+      "51",
+      "53",
+      "B1",
+      "B3",
+      "K1",
+      "K3",
+      "MM",
+      "MN",
+      "P1",
+      "P3",
+      "R1",
+      "R3",
+      "T1",
+      "T3"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "P3",
+    "eto": []
+  }
+]

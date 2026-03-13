@@ -1,0 +1,45 @@
+[
+  {
+    "model": "G025M",
+    "feature_group": "preselected_options",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "P"
+        ]
+      }
+    ],
+    "allowed": [
+      "I",
+      "M",
+      "P",
+      "Z"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "Z",
+    "eto": []
+  },
+  {
+    "model": "G025M",
+    "feature_group": "preselected_options",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "M",
+          "I"
+        ]
+      }
+    ],
+    "allowed": [
+      "I",
+      "M",
+      "P",
+      "Z"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "Z",
+    "eto": []
+  }
+]

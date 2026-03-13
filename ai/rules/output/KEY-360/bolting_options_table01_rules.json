@@ -1,0 +1,37 @@
+{
+  "rules": [
+    {
+      "feature_group": "BodyMaterial-Boltingoptions-EndConnection",
+      "conditions": [
+        {
+          "body_material": [ "QC", "CA", "CC", "ZZ" ],
+          "end_connection": [ "W0", "L0" ],
+          "bolting_options": {
+            "allowed": [ "NOT" ]
+          }
+        },
+        {
+          "body_material": [ "QC", "CA", "CC", "ZZ" ],
+          "end_connection": [ "L0", "W0" ],
+          "bolting_options": {
+            "allowed": [ "DES" ]
+          }
+        },
+        {
+          "body_material": [ "U2", "V1", "U5", "V5", "SS", "HA", "SJ", "M3", "SE" ],
+          "end_connection": [ "W0", "L0" ],
+          "bolting_options": {
+            "excluded": [ "NOT" ]
+          }
+        },
+        {
+          "body_material": [ "U2", "V1", "U5", "V5", "SS", "HA", "SJ", "M3", "SE" ],
+          "end_connection": [ "L0", "W0" ],
+          "bolting_options": {
+            "excluded": [ "DES" ]
+          }
+        }
+      ]
+    }
+  ]
+}

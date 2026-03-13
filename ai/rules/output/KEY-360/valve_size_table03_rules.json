@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "feature_group": "ValveSize-BallDiscGateMaterial",
+      "conditions": [
+        {
+          "valve_size": [ "0050", "0065", "0080", "0100", "0125", "0150", "0200", "0250", "0300", "0350", "0400", "0450", "0500", "0600", "0750", "0900" ],
+          "ball_disc_gate_material": {
+            "allowed": [ "Q00", "U00", "S30", "S00", "S01", "V00", "H00", "S40", "S41", "M30", "M31", "V30", "ZZZ" ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "rules": [
+    {
+      "feature_group": "ValveSize-BodyMaterial",
+      "conditions": [
+        {
+          "valve_size": [ "0020", "0025", "0032", "0040" ],
+          "body_material": {
+            "allowed": [ "D5" ],
+            "excluded": [ "D1", "D2", "D3", "CQ", "SQ" ]
+          }
+        },
+        {
+          "valve_size": [ "0020", "0025", "0032", "0040" ],
+          "body_material": {
+            "allowed": [ "D1", "D2", "D3", "CQ", "SQ" ],
+            "excluded": [ "D5" ]
+          }
+        }
+      ]
+    }
+  ]
+}

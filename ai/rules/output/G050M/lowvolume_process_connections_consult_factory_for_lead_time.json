@@ -1,0 +1,22 @@
+[
+  {
+    "model": "G050M",
+    "feature_group": "lowvolume_process_connections_consult_factory_for_lead_time",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "M"
+        ]
+      }
+    ],
+    "allowed": [
+      "122",
+      "172",
+      "176"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "176",
+    "eto": []
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "model": "CMF100M",
+    "feature_group": "measurement_application_software",
+    "conditions": [
+      {}
+    ],
+    "allowed": [
+      "A",
+      "B",
+      "C",
+      "Z"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": null,
+    "eto": []
+  }
+]

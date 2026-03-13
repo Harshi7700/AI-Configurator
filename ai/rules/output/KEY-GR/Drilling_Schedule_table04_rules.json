@@ -1,0 +1,108 @@
+{
+  "rules": [
+    {
+      "feature_group": "EndConnection-ValveSize-DrillingSchedule",
+      "conditions": [
+        {
+          "valve_size": [ "0600", "1000", "1200" ],
+          "end_connection": [ "F0" ],
+          "drilling_schedule": {
+            "allowed": [ "P2", "A1", "AE", "AD", "J3" ],
+            "excluded": [ "P3", "P4", "PB", "DE", "JM", "M1", "M2", "M3", "M6", "MJ", "MB" ],
+            "eto": [ "P1", "C2", "J1", "B2" ]
+          }
+        },
+        {
+          "valve_size": [ "0700" ],
+          "end_connection": [ "F0" ],
+          "drilling_schedule": {
+            "allowed": [ "P2", "A1", "AE", "AD", "J3" ],
+            "excluded": [ "P1", "P3", "P4", "PB", "DE", "JM", "M1", "M2", "M3", "M6", "MJ", "MB" ],
+            "eto": [ "C2", "J1", "B2" ]
+          }
+        },
+        {
+          "valve_size": [ "0750" ],
+          "end_connection": [ "F0" ],
+          "drilling_schedule": {
+            "allowed": [ "A1", "AE", "AD", "MJ" ],
+            "excluded": [ "P1", "P2", "P3", "P4", "PB", "DE", "J3", "JM", "M1", "M2", "M3", "M6", "MB" ],
+            "eto": [ "C2", "J1", "B2" ]
+          }
+        },
+        {
+          "valve_size": [ "0800" ],
+          "end_connection": [ "F0" ],
+          "drilling_schedule": {
+            "allowed": [ "P2", "A1", "AE", "AD", "J3" ],
+            "excluded": [ "P1", "P3", "P4", "PB", "DE", "JM", "B2", "M1", "M2", "M3", "M6", "MJ", "MB" ],
+            "eto": [ "C2", "J1" ]
+          }
+        },
+        {
+          "valve_size": [ "0900" ],
+          "end_connection": [ "F0" ],
+          "drilling_schedule": {
+            "allowed": [ "A1", "AE", "AD", "MJ" ],
+            "excluded": [ "P2", "P3", "P4", "PB", "DE", "J3", "JM", "M1", "M2", "M3", "M6", "MB" ],
+            "eto": [ "P1", "C2", "J1", "B2" ]
+          }
+        },
+        {
+          "valve_size": [ "1050" ],
+          "end_connection": [ "F0" ],
+          "drilling_schedule": {
+            "allowed": [ "A1" ],
+            "excluded": [ "P1", "P2", "P3", "P4", "PB", "AE", "AD", "DE", "J1", "J3", "JM", "M1", "M2", "M3", "M6", "MJ", "MB" ],
+            "eto": [ "C2", "B2" ]
+          }
+        },
+        {
+          "valve_size": [ "1100", "1500" ],
+          "end_connection": [ "F0" ],
+          "drilling_schedule": {
+            "allowed": [ "P2", "A1", "J3" ],
+            "excluded": [ "P1", "P3", "P4", "PB", "AE", "AD", "DE", "JM", "B2", "M1", "M2", "M3", "M6", "MJ", "MB" ],
+            "eto": [ "C2", "J1" ]
+          }
+        },
+        {
+          "valve_size": [ "1350" ],
+          "end_connection": [ "F0" ],
+          "drilling_schedule": {
+            "allowed": [ "A1", "J3" ],
+            "excluded": [ "P1", "P2", "P3", "P4", "PB", "AE", "AD", "DE", "JM", "B2", "M1", "M2", "M3", "M6", "MJ", "MB" ],
+            "eto": [ "C2", "J1" ]
+          }
+        },
+        {
+          "valve_size": [ "1400", "1800" ],
+          "end_connection": [ "F0" ],
+          "drilling_schedule": {
+            "allowed": [ "P2", "A1", "AD" ],
+            "excluded": [ "P3", "P4", "PB", "AE", "DE", "J1", "J3", "JM", "B2", "M1", "M2", "M3", "M6", "MJ", "MB" ],
+            "eto": [ "P1", "C2" ]
+          }
+        },
+        {
+          "valve_size": [ "1600" ],
+          "end_connection": [ "F0" ],
+          "drilling_schedule": {
+            "allowed": [ "P2", "A1", "AD" ],
+            "excluded": [ "P1", "P3", "P4", "PB", "AE", "DE", "J1", "J3", "JM", "B2", "M1", "M2", "M3", "M6", "MJ", "MB" ],
+            "eto": [ "C2" ]
+          }
+        },
+        {
+          "valve_size": [ "1650" ],
+          "end_connection": [ "F0" ],
+          "drilling_schedule": {
+            "allowed": [ "P2", "A1" ],
+            "excluded": [ "P1", "P3", "P4", "PB", "AE", "AD", "DE", "J1", "J3", "JM", "B2", "M1", "M2", "M3", "M6", "MJ", "MB" ],
+            "eto": [ "C2" ]
+          }
+        }
+      ]
+    }
+  ]
+}

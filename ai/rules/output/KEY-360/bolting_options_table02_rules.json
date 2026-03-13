@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "feature_group": "EndConnection-Boltingoptions",
+      "conditions": [
+        {
+          "end_connection": [ "W0" ],
+          "bolting_options": {
+            "allowed": [ "B07" ],
+            "excluded": [ "BL7" ]
+          }
+        },
+        {
+          "end_connection": [ "L0" ],
+          "bolting_options": {
+            "allowed": [ "B07", "BL7" ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "model": "G050M",
+    "feature_group": "wetted_surface_finish",
+    "conditions": [
+      {
+        "case_options": [
+          "D"
+        ]
+      }
+    ],
+    "allowed": [
+      "M"
+    ],
+    "excluded": [
+      "F",
+      "S"
+    ],
+    "implies": [],
+    "default": null,
+    "eto": []
+  }
+]

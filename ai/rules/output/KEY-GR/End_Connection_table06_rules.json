@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "feature_group": "EndConnection-CoatingPainting",
+      "conditions": [
+        {
+          "end_connection": [ "W0", "L0", "F0" ],
+          "coating_painting": {
+            "allowed": [ "C03", "C04", "C05", "CF4" ]
+          }
+        }
+      ]
+    }
+  ]
+}

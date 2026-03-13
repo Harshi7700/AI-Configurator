@@ -1,0 +1,43 @@
+[
+  {
+    "model": "G050M",
+    "feature_group": "calibration_options",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "P"
+        ]
+      }
+    ],
+    "allowed": [
+      "1",
+      "A",
+      "Z"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "Z",
+    "eto": []
+  },
+  {
+    "model": "G050M",
+    "feature_group": "calibration_options",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "M",
+          "I"
+        ]
+      }
+    ],
+    "allowed": [
+      "1",
+      "A",
+      "Z"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "Z",
+    "eto": []
+  }
+]

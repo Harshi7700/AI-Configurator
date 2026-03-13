@@ -1,0 +1,57 @@
+{
+  "rules": [
+    {
+      "feature_group": "BallDiscGateMaterial-SeatMaterial",
+      "conditions": [
+        {
+          "ball_disc_gate_material": [ "Q00" ],
+          "seat_material": {
+            "allowed": [ "R1", "RD", "TG", "N1", "E1", "F0", "ZZ" ],
+            "excluded": [ "TB", "R2", "U0", "U2", "U9", "R7", "R6", "M5", "M9" ]
+          }
+        },
+        {
+          "ball_disc_gate_material": [ "U00", "V00", "H00", "M30" ],
+          "seat_material": {
+            "allowed": [ "RD", "TG", "N1", "E1", "F0", "ZZ" ],
+            "excluded": [ "R1", "TB", "R2", "U0", "U2", "U9", "R7", "R6", "M5", "M9" ]
+          }
+        },
+        {
+          "ball_disc_gate_material": [ "U01", "V01" ],
+          "seat_material": {
+            "allowed": [ "RD", "TG", "U9", "N1", "E1", "F0", "ZZ" ],
+            "excluded": [ "R1", "TB", "R2", "U0", "U2", "R7", "R6", "M5", "M9" ]
+          }
+        },
+        {
+          "ball_disc_gate_material": [ "S30", "S00", "S40" ],
+          "seat_material": {
+            "allowed": [ "R1", "RD", "TB", "TG", "R2", "N1", "E1", "F0", "ZZ" ],
+            "excluded": [ "U0", "U2", "U9", "R7", "R6", "M5", "M9" ]
+          }
+        },
+        {
+          "ball_disc_gate_material": [ "S01", "S41" ],
+          "seat_material": {
+            "allowed": [ "R1", "RD", "TB", "TG", "R2", "U0", "U2", "N1", "E1", "F0", "R7", "R6", "M5", "M9", "ZZ" ],
+            "excluded": [ "U9" ]
+          }
+        },
+        {
+          "ball_disc_gate_material": [ "M31" ],
+          "seat_material": {
+            "allowed": [ "RD", "TG", "U9", "N1", "E1", "F0", "R6", "M9", "ZZ" ],
+            "excluded": [ "R1", "TB", "R2", "U0", "U2", "R7", "M5" ]
+          }
+        },
+        {
+          "ball_disc_gate_material": [ "ZZZ" ],
+          "seat_material": {
+            "allowed": [ "R1", "RD", "TB", "TG", "R2", "U0", "U2", "U9", "N1", "E1", "F0", "R7", "R6", "M5", "M9", "ZZ" ]
+          }
+        }
+      ]
+    }
+  ]
+}

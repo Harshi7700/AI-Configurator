@@ -1,0 +1,30 @@
+{
+  "rules": [
+    {
+      "feature_group": "SeatMaterial-Sealing",
+      "conditions": [
+        {
+          "seat_material": [ "R1", "RD", "R2", "U0", "U2", "U9", "N1", "E1", "F0" ],
+          "sealing": {
+            "allowed": [ "G1", "PG", "PF", "PP", "ZZ" ],
+            "excluded": [ "TG", "TP" ]
+          }
+        },
+        {
+          "seat_material": [ "TB", "TG", "ZZ" ],
+          "sealing": {
+            "allowed": [ "G1", "TG", "TP", "PG", "PF", "PP", "ZZ" ]
+          }
+        },
+        {
+          "seat_material": [ "R7", "R6", "M5", "M9" ],
+          "sealing": {
+            "allowed": [ "ZZ" ],
+            "excluded": [ "TG", "TP", "PG", "PF", "PP" ],
+            "default": [ "G1" ]
+          }
+        }
+      ]
+    }
+  ]
+}

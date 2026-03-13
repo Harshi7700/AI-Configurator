@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "feature_group": "DrillingSchedule-OperatorMounting",
+      "conditions": [
+        {
+          "drilling_schedule": [ "P1", "P4", "M1", "M2" ],
+          "operator_mounting_type": {
+            "allowed": [ "I" ],
+            "excluded": [ "K" ]
+          }
+        },
+        {
+          "drilling_schedule": [ "P2", "P3", "PB", "A1", "C2", "AE", "AD", "DE", "J1", "J3", "JM", "B2", "M3", "M6", "MJ", "MB", "ZZ" ],
+          "operator_mounting_type": {
+            "allowed": [ "I", "K" ]
+          }
+        }
+      ]
+    }
+  ]
+}

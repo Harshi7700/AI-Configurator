@@ -1,0 +1,21 @@
+{
+  "rules": [
+    {
+      "feature_group": "StemMaterial-Certificatesapprovals",
+      "conditions": [
+        {
+          "stem_material": [ "KD", "U0", "V0", "H0", "E2", "Q5", "ZZ" ],
+          "certificates_approvals": {
+            "allowed": [ "NAC" ]
+          }
+        },
+        {
+          "stem_material": [ "M1", "S0", "KB" ],
+          "certificates_approvals": {
+            "excluded": [ "NAC" ]
+          }
+        }
+      ]
+    }
+  ]
+}

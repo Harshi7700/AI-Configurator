@@ -1,0 +1,9 @@
+
+streamlit
+pandas
+openpyxl
+xlrd             # for .xls uploads
+psycopg2-binary
+python-dotenv    # for env variables (.env)
+fpdf2
+PyPDF2

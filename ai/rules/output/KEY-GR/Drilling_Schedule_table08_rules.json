@@ -1,0 +1,130 @@
+{
+  "rules": [
+    {
+      "feature_group": "OperatorMounting-EndConnection-ValveSize-DrillingSchedule",
+      "conditions": [
+        {
+          "valve_size": [ "0050", "0065", "0080", "0125" ],
+          "end_connection": [ "W0" ],
+          "operator_mounting_type": [ "K" ],
+          "drilling_schedule": {
+            "allowed": [ "DE", "JM", "M3", "M6" ],
+            "excluded": [ "P2", "P3", "AE", "AD", "M1", "M2", "MJ", "MB" ],
+            "default": [ "A1" ],
+            "eto": [ "P1", "P4", "PB", "C2", "J1", "J3", "B2" ]
+          }
+        },
+        {
+          "valve_size": [ "0100", "0150" ],
+          "end_connection": [ "W0" ],
+          "operator_mounting_type": [ "K" ],
+          "drilling_schedule": {
+            "allowed": [ "AE", "AD", "JM", "M3", "M6" ],
+            "excluded": [ "P2", "P3", "DE", "M1", "M2", "MJ", "MB" ],
+            "default": [ "A1" ],
+            "eto": [ "P1", "P4", "PB", "C2", "J1", "J3", "B2" ]
+          }
+        },
+        {
+          "valve_size": [ "0200", "0250", "0300" ],
+          "end_connection": [ "W0" ],
+          "operator_mounting_type": [ "K" ],
+          "drilling_schedule": {
+            "allowed": [ "AE", "AD", "JM", "M3", "M6" ],
+            "excluded": [ "PB", "DE", "M1", "M2", "MJ", "MB" ],
+            "default": [ "A1" ],
+            "eto": [ "P1", "P2", "P3", "P4", "C2", "J1", "J3", "B2" ]
+          }
+        },
+        {
+          "valve_size": [ "0350", "0400" ],
+          "end_connection": [ "W0" ],
+          "operator_mounting_type": [ "K" ],
+          "drilling_schedule": {
+            "allowed": [ "DE", "JM", "M3" ],
+            "excluded": [ "PB", "AE", "AD", "M1", "M2", "M6", "MJ", "MB" ],
+            "default": [ "A1" ],
+            "eto": [ "P1", "P2", "P3", "P4", "C2", "J1", "J3", "B2" ]
+          }
+        },
+        {
+          "valve_size": [ "0450" ],
+          "end_connection": [ "W0" ],
+          "operator_mounting_type": [ "K" ],
+          "drilling_schedule": {
+            "allowed": [ "AE", "AD", "JM", "M3" ],
+            "excluded": [ "P2", "PB", "C2", "DE", "M1", "M2", "M6", "MB" ],
+            "default": [ "A1" ],
+            "eto": [ "P1", "P3", "P4", "J1", "J3", "B2", "MJ" ]
+          }
+        },
+        {
+          "valve_size": [ "0500" ],
+          "end_connection": [ "W0" ],
+          "operator_mounting_type": [ "K" ],
+          "drilling_schedule": {
+            "allowed": [ "DE", "JM", "M3" ],
+            "excluded": [ "P2", "PB", "C2", "AE", "AD", "M1", "M2", "M6", "MB" ],
+            "default": [ "A1" ],
+            "eto": [ "P1", "P3", "P4", "J1", "J3", "B2", "MJ" ]
+          }
+        },
+        {
+          "valve_size": [ "0600" ],
+          "end_connection": [ "W0" ],
+          "operator_mounting_type": [ "K" ],
+          "drilling_schedule": {
+            "allowed": [ "AE", "AD", "J1", "J3", "M3" ],
+            "excluded": [ "PB", "C2", "DE", "JM", "M1", "M2", "M6", "MJ", "MB" ],
+            "default": [ "A1" ],
+            "eto": [ "P1", "P2", "P3", "P4", "B2" ]
+          }
+        },
+        {
+          "valve_size": [ "0700" ],
+          "end_connection": [ "W0" ],
+          "operator_mounting_type": [ "K" ],
+          "drilling_schedule": {
+            "allowed": [ "AE", "AD", "J1", "J3", "B2" ],
+            "excluded": [ "P3", "PB", "C2", "DE", "JM", "M1", "M2", "M3", "M6", "MJ", "MB" ],
+            "default": [ "A1" ],
+            "eto": [ "P1", "P2", "P4" ]
+          }
+        },
+        {
+          "valve_size": [ "0750" ],
+          "end_connection": [ "W0" ],
+          "operator_mounting_type": [ "K" ],
+          "drilling_schedule": {
+            "allowed": [ "AE", "AD", "J1", "J3", "B2" ],
+            "excluded": [ "P1", "P2", "P3", "PB", "C2", "DE", "JM", "M1", "M2", "M3", "M6", "MB" ],
+            "default": [ "A1" ],
+            "eto": [ "P4", "MJ" ]
+          }
+        },
+        {
+          "valve_size": [ "0800" ],
+          "end_connection": [ "W0" ],
+          "operator_mounting_type": [ "K" ],
+          "drilling_schedule": {
+            "allowed": [ "DE", "J1", "J3" ],
+            "excluded": [ "P3", "PB", "C2", "AE", "AD", "JM", "B2", "M1", "M2", "M3", "M6", "MJ", "MB" ],
+            "default": [ "A1" ],
+            "eto": [ "P1", "P2", "P4" ]
+          }
+        },
+        {
+          "valve_size": [ "0900" ],
+          "end_connection": [ "W0" ],
+          "operator_mounting_type": [ "K" ],
+          "drilling_schedule": {
+            "allowed": [ "DE", "J1", "J3", "B2" ],
+            "excluded": [ "P2", "P3", "PB", "C2", "AE", "AD", "JM", "M1", "M2", "M3", "M6", "MB" ],
+            "default": [ "A1" ],
+            "eto": [ "P1", "P4", "MJ" ]
+          }
+        }
+      ]
+    }
+  ]
+}

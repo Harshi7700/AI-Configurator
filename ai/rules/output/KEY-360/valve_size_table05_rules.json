@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "feature_group": "ValveSize-Pressurerating",
+      "conditions": [
+        {
+          "valve_size": [ "0050", "0065", "0080", "0100", "0125", "0150", "0250", "0300", "0350", "0400", "0450", "0500", "0600", "0750" ],
+          "pressure_rating": {
+            "allowed": [ "S0" ]
+          }
+        },
+        {
+          "valve_size": [ "0200", "0900" ],
+          "pressure_rating": {
+            "allowed": [ "S0" ],
+            "excluded": [ "S0" ]
+          }
+        }
+      ]
+    }
+  ]
+}

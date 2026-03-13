@@ -1,0 +1,23 @@
+{
+  "rules": [
+    {
+      "feature_group": "EndConnection-Drillingschedulethread",
+      "conditions": [
+        {
+          "end_connection": [ "W0", "L0" ],
+          "drilling_schedule_thread": {
+            "allowed": [ "P04", "B27", "SFR", "CLF" ],
+            "excluded": [ "VSH", "FRF" ]
+          }
+        },
+        {
+          "end_connection": [ "F0" ],
+          "drilling_schedule_thread": {
+            "allowed": [ "P04", "B27", "VSH", "FRF" ],
+            "excluded": [ "SFR", "CLF" ]
+          }
+        }
+      ]
+    }
+  ]
+}

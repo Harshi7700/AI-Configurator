@@ -1,0 +1,18 @@
+[
+  {
+    "model": "CMF100M",
+    "feature_group": "factory_options",
+    "conditions": [
+      {}
+    ],
+    "allowed": [
+      "R",
+      "X",
+      "Z"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": null,
+    "eto": []
+  }
+]

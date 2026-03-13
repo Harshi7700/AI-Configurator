@@ -1,0 +1,18 @@
+[
+  {
+    "model": "CMF100M",
+    "feature_group": "case_options",
+    "conditions": [
+      {}
+    ],
+    "allowed": [
+      "D",
+      "N",
+      "P"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": null,
+    "eto": []
+  }
+]

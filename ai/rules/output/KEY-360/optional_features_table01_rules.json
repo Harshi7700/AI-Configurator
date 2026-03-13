@@ -1,0 +1,21 @@
+{
+  "rules": [
+    {
+      "feature_group": "SeriesModel-Endconnectionoptions",
+      "conditions": [
+        {
+          "series_model": [ "0360", "0370" ],
+          "end_connection_options": {
+            "excluded": [ "DTL" ]
+          }
+        },
+        {
+          "series_model": [ "0362", "0372" ],
+          "end_connection_options": {
+            "allowed": [ "DTL" ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "feature_group": "ValveSize-Region",
+      "conditions": [
+        {
+          "valve_size": [ "0020", "0025" ],
+          "region": {
+            "allowed": [ "EU", "SG" ],
+            "excluded": [ "US", "CN" ]
+          }
+        },
+        {
+          "valve_size": [ "0032", "0040" ],
+          "region": {
+            "allowed": [ "EU" ],
+            "excluded": [ "US", "SG", "CN" ]
+          }
+        },
+        {
+          "valve_size": [ "0050" ],
+          "region": {
+            "allowed": [ "US", "EU", "SG", "CN" ]
+          }
+        }
+      ]
+    }
+  ]
+}

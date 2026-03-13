@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "feature_group": "SeatMaterial-StemMaterial",
+      "conditions": [
+        {
+          "seat_material": [ "E0", "N0", "N9", "F0", "E5", "H1", "P0", "EA" ],
+          "stem_material": {
+            "allowed": [ "S0", "S2", "U0", "V0", "M1" ]
+          }
+        },
+        {
+          "seat_material": [ "E6", "N8" ],
+          "stem_material": {
+            "allowed": [ "S2", "V0" ],
+            "excluded": [ "S0", "U0", "M1" ]
+          }
+        }
+      ]
+    }
+  ]
+}

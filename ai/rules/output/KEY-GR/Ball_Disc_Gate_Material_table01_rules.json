@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "feature_group": "DiscMaterial-SeatMaterial",
+      "conditions": [
+        {
+          "disc_material": [ "D01", "D02", "D03", "D04", "D07", "U00", "V00", "S00", "S10", "A00", "N00" ],
+          "seat_material": {
+            "allowed": [ "E0", "N0", "N9", "F0", "E5", "H1", "E6", "N8", "P0", "EA" ]
+          }
+        }
+      ]
+    }
+  ]
+}

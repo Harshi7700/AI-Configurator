@@ -1,0 +1,32 @@
+{
+  "rules": [
+    {
+      "feature_group": "EndConnection-ValveSize-SeatMaterial",
+      "conditions": [
+        {
+          "valve_size": [ "0040" ],
+          "end_connection": [ "F0" ],
+          "seat_material": {
+            "allowed": [ "EPDM - FG", "Special" ],
+            "excluded": [ "NBR", "FKM", "KALREZ 7075", "FFKM (Kalrez)" ]
+          }
+        },
+        {
+          "valve_size": [ "0040", "0050" ],
+          "end_connection": [ "F0" ],
+          "seat_material": {
+            "allowed": [ "NBR", "EPDM - FG", "FKM", "KALREZ 7075", "FFKM (Kalrez)", "Special" ]
+          }
+        },
+        {
+          "valve_size": [ "0065", "0080", "0100", "0125", "0150", "0200", "0250", "0300" ],
+          "end_connection": [ "F0" ],
+          "seat_material": {
+            "allowed": [ "NBR", "EPDM - FG", "FKM", "Special" ],
+            "excluded": [ "KALREZ 7075", "FFKM (Kalrez)" ]
+          }
+        }
+      ]
+    }
+  ]
+}

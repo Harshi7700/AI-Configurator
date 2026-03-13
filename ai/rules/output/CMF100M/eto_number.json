@@ -1,0 +1,16 @@
+[
+  {
+    "model": "CMF100M",
+    "feature_group": "eto_number",
+    "conditions": [
+      {}
+    ],
+    "allowed": [
+      "99999"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": null,
+    "eto": []
+  }
+]

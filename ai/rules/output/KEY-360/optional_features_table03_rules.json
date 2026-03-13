@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "feature_group": "BodyMaterial-CoatingPainting",
+      "conditions": [
+        {
+          "body_material": [ "QC", "U2", "V1", "U5", "V5", "SS", "HA", "SJ", "M3", "SE" ],
+          "coating_painting": {
+            "allowed": [ "PZZ" ],
+            "excluded": [ "CH2" ]
+          }
+        },
+        {
+          "body_material": [ "CA", "CC" ],
+          "coating_painting": {
+            "allowed": [ "CH2", "PZZ" ]
+          }
+        }
+      ]
+    }
+  ]
+}

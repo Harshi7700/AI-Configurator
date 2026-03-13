@@ -1,0 +1,15 @@
+{
+  "rules": [
+    {
+      "feature_group": "ValveSize-BodyMaterial",
+      "conditions": [
+        {
+          "valve_size": [ "0050", "0065", "0080", "0100", "0125", "0150", "0200", "0250", "0300", "0350", "0400", "0450", "0500", "0600", "0750", "0900" ],
+          "body_material": {
+            "allowed": [ "QC", "CA", "U2", "V1", "U5", "V5", "SS", "HA", "SJ", "CC", "M3", "SE", "ZZ" ]
+          }
+        }
+      ]
+    }
+  ]
+}

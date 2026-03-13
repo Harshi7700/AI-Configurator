@@ -1,0 +1,24 @@
+{
+  "rules": [
+    {
+      "feature_group": "SeriesModel-Pressurerating",
+      "conditions": [
+        {
+          "series_model": [ "0360", "0362" ],
+          "pressure_rating": {
+            "allowed": [ "ZZ" ],
+            "excluded": [ "A2" ],
+            "default": [ "A1" ]
+          }
+        },
+        {
+          "series_model": [ "0370", "0372" ],
+          "pressure_rating": {
+            "allowed": [ "A1", "ZZ" ],
+            "default": [ "A2" ]
+          }
+        }
+      ]
+    }
+  ]
+}

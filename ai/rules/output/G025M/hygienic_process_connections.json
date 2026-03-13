@@ -1,0 +1,22 @@
+[
+  {
+    "model": "G025M",
+    "feature_group": "hygienic_process_connections",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "P"
+        ]
+      }
+    ],
+    "allowed": [
+      "121",
+      "E58",
+      "E59"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "121",
+    "eto": []
+  }
+]

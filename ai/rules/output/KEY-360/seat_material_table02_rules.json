@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "feature_group": "SeatMaterial-Pressurerating",
+      "conditions": [
+        {
+          "seat_material": [ "R1", "RD", "TB", "TG", "R2", "U0", "U2", "U9", "N1", "E1", "F0", "ZZ" ],
+          "pressure_rating": {
+            "allowed": [ "A1", "A2" ]
+          }
+        },
+        {
+          "seat_material": [ "R7", "R6", "M5", "M9" ],
+          "pressure_rating": {
+            "allowed": [ "A1" ],
+            "excluded": [ "A2" ]
+          }
+        }
+      ]
+    }
+  ]
+}

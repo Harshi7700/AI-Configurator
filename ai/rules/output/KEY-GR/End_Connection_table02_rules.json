@@ -1,0 +1,23 @@
+{
+  "rules": [
+    {
+      "feature_group": "EndConnection-DiscMaterial",
+      "conditions": [
+        {
+          "end_connection": [ "W0", "L0" ],
+          "disc_material": {
+            "allowed": [ "D01", "D02", "D03", "D04", "U00", "V00", "S00", "S10", "A00", "N00" ],
+            "excluded": [ "D07" ]
+          }
+        },
+        {
+          "end_connection": [ "F0" ],
+          "disc_material": {
+            "allowed": [ "D02", "D03", "D04", "D07", "U00", "V00", "S00", "S10", "A00", "N00" ],
+            "excluded": [ "D01" ]
+          }
+        }
+      ]
+    }
+  ]
+}

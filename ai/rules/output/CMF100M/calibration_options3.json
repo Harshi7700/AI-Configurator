@@ -1,0 +1,19 @@
+[
+  {
+    "model": "CMF100M",
+    "feature_group": "calibration_options3",
+    "conditions": [
+      {}
+    ],
+    "allowed": [
+      "2",
+      "3",
+      "D",
+      "Z"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": null,
+    "eto": []
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "feature_group": "ValveSize-EndConnection-BodyMaterial",
+      "conditions": [
+        {
+          "valve_size": [ "0700", "0750", "0800", "0900" ],
+          "end_connection": [ "L0", "W0" ],
+          "body_material": {
+            "excluded": [ "CQ", "SQ" ]
+          }
+        }
+      ]
+    }
+  ]
+}

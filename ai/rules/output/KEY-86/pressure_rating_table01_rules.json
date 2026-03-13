@@ -1,0 +1,23 @@
+{
+  "rules": [
+    {
+      "feature_group": "Drillingschedulethread-Pressurerating",
+      "conditions": [
+        {
+          "drilling_schedule_thread": [ "ALL" ],
+          "pressure_rating": {
+            "excluded": [ "ZZ" ],
+            "implies": [ "16" ]
+          }
+        },
+        {
+          "drilling_schedule_thread": [ "ZZ" ],
+          "pressure_rating": {
+            "excluded": [ "16" ],
+            "implies": [ "ZZ" ]
+          }
+        }
+      ]
+    }
+  ]
+}

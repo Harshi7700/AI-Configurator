@@ -1,0 +1,25 @@
+{
+  "rules": [
+    {
+      "feature_group": "SeriesModel-Drillingschedulethread",
+      "conditions": [
+        {
+          "series_model": [ "0360", "0362" ],
+          "drilling_schedule_thread": {
+            "allowed": [ "ZZ" ],
+            "excluded": [ "A2" ],
+            "default": [ "A1" ]
+          }
+        },
+        {
+          "series_model": [ "0370", "0372" ],
+          "drilling_schedule_thread": {
+            "allowed": [ "ZZ" ],
+            "excluded": [ "A1" ],
+            "default": [ "A2" ]
+          }
+        }
+      ]
+    }
+  ]
+}

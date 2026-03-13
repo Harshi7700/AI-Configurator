@@ -1,0 +1,26 @@
+{
+  "rules": [
+    {
+      "feature_group": "OperatorMounting-EndConnection-ValveSize-BodyMaterial",
+      "conditions": [
+        {
+          "operator_mounting_type": [ "I" ],
+          "end_connection": [ "L0", "W0" ],
+          "body_material": {
+            "allowed": [ "D2" ],
+            "excluded": [ "D3" ]
+          }
+        },
+        {
+          "operator_mounting_type": [ "I", "K" ],
+          "end_connection": [ "F0" ],
+          "valve_size": [ "0750", "0800", "0900" ],
+          "body_material": {
+            "allowed": [ "D3" ],
+            "excluded": [ "D2" ]
+          }
+        }
+      ]
+    }
+  ]
+}

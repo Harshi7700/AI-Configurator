@@ -1,0 +1,39 @@
+[
+  {
+    "model": "G050M",
+    "feature_group": "factory_options",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "P"
+        ]
+      }
+    ],
+    "allowed": [
+      "Z"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "Z",
+    "eto": []
+  },
+  {
+    "model": "G050M",
+    "feature_group": "factory_options",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "M",
+          "I"
+        ]
+      }
+    ],
+    "allowed": [
+      "Z"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "Z",
+    "eto": []
+  }
+]

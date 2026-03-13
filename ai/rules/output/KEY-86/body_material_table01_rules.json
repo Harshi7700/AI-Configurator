@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "feature_group": "BodyMaterial-SeatMaterial",
+      "conditions": [
+        {
+          "body_material": [ "I3" ],
+          "seat_material": {
+            "allowed": [ "N1", "F0", "E1", "K2", "K0" ]
+          }
+        },
+        {
+          "body_material": [ "SQ" ],
+          "seat_material": {
+            "allowed": [ "N1", "F0", "E1" ],
+            "excluded": [ "K2", "K0" ]
+          }
+        }
+      ]
+    }
+  ]
+}

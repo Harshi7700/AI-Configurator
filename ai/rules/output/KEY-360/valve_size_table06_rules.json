@@ -1,0 +1,30 @@
+{
+  "rules": [
+    {
+      "feature_group": "ValveSize-SeatMaterial",
+      "conditions": [
+        {
+          "valve_size": [ "0050", "0065", "0080", "0100", "0125", "0150", "0200", "0250", "0300", "0350" ],
+          "seat_material": {
+            "allowed": [ "R1", "R7", "R6", "RD", "TB", "TG", "R2", "U0", "U2", "U9", "N1", "F0", "M5", "M9", "ZZ" ]
+          }
+        },
+        {
+          "valve_size": [ "0400", "0450", "0500", "0600" ],
+          "seat_material": {
+            "allowed": [ "R1", "R7", "R6", "TB", "U2", "N1", "F0", "M5", "M9", "ZZ" ],
+            "excluded": [ "RD", "TG", "R2", "U0", "U9" ]
+          }
+        },
+        {
+          "valve_size": [ "0750", "0900" ],
+          "seat_material": {
+            "allowed": [ "ZZ" ],
+            "excluded": [ "R7", "R6", "RD", "TB", "TG", "R2", "U0", "U2", "U9", "N1", "F0", "M5", "M9" ],
+            "default": [ "R1" ]
+          }
+        }
+      ]
+    }
+  ]
+}

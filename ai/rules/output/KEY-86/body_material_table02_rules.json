@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "feature_group": "BodyMaterial-CoatingPainting",
+      "conditions": [
+        {
+          "body_material": [ "I3" ],
+          "coating_painting": {
+            "allowed": [ "CHT", "CNP", "PZZ" ]
+          }
+        },
+        {
+          "body_material": [ "SQ" ],
+          "coating_painting": {
+            "allowed": [ "PZZ" ],
+            "excluded": [ "CHT", "CNP" ]
+          }
+        }
+      ]
+    }
+  ]
+}

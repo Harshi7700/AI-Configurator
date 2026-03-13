@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "feature_group": "DrillingSchedule-EndConnection",
+      "conditions": [
+        {
+          "drilling_schedule": [ "P1", "P2", "A1", "C2", "AE", "AD", "J1", "J3", "B2", "MJ", "ZZ" ],
+          "end_connection": {
+            "allowed": [ "F0", "L0", "W0" ]
+          }
+        },
+        {
+          "drilling_schedule": [ "P3", "P4", "PB", "DE" ],
+          "end_connection": {
+            "allowed": [ "L0", "W0" ],
+            "excluded": [ "F0" ]
+          }
+        },
+        {
+          "drilling_schedule": [ "JM", "M1", "M2", "M3", "M6", "MB" ],
+          "end_connection": {
+            "allowed": [ "W0" ],
+            "excluded": [ "F0", "L0" ]
+          }
+        }
+      ]
+    }
+  ]
+}

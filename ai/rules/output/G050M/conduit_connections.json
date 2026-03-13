@@ -1,0 +1,27 @@
+[
+  {
+    "model": "G050M",
+    "feature_group": "conduit_connections",
+    "conditions": [
+      {
+        "case_options": [
+          "D"
+        ]
+      }
+    ],
+    "allowed": [
+      "A",
+      "B",
+      "E",
+      "G",
+      "H",
+      "J"
+    ],
+    "excluded": [
+      "F"
+    ],
+    "implies": [],
+    "default": null,
+    "eto": []
+  }
+]

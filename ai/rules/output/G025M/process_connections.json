@@ -1,0 +1,46 @@
+[
+  {
+    "model": "G025M",
+    "feature_group": "process_connections",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "I"
+        ]
+      }
+    ],
+    "allowed": [
+      "113",
+      "114",
+      "121",
+      "319",
+      "E53"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "113",
+    "eto": []
+  },
+  {
+    "model": "G025M",
+    "feature_group": "process_connections",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "P"
+        ]
+      }
+    ],
+    "allowed": [
+      "113",
+      "114",
+      "121",
+      "319",
+      "E53"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "121",
+    "eto": []
+  }
+]

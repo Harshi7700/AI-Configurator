@@ -1,0 +1,23 @@
+{
+  "rules": [
+    {
+      "feature_group": "SeatMaterial-Sealing",
+      "conditions": [
+        {
+          "seat_material": [ "N1", "E1", "F0" ],
+          "sealing": {
+            "excluded": [ "GE" ],
+            "implies": [ "P0" ]
+          }
+        },
+        {
+          "seat_material": [ "K2", "K0" ],
+          "sealing": {
+            "excluded": [ "P0" ],
+            "implies": [ "GE" ]
+          }
+        }
+      ]
+    }
+  ]
+}

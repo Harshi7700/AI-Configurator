@@ -1,0 +1,21 @@
+{
+  "rules": [
+    {
+      "feature_group": "Region-Nameplatetagging",
+      "conditions": [
+        {
+          "region": [ "USA", "EU", "MEA", "SG" ],
+          "nameplate_tagging": {
+            "excluded": [ "NP5" ]
+          }
+        },
+        {
+          "region": [ "CN" ],
+          "nameplate_tagging": {
+            "allowed": [ "NP5" ]
+          }
+        }
+      ]
+    }
+  ]
+}

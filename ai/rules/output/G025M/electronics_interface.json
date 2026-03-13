@@ -1,0 +1,59 @@
+[
+  {
+    "model": "G025M",
+    "feature_group": "electronics_interface",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "P"
+        ]
+      }
+    ],
+    "allowed": [
+      "42",
+      "43",
+      "46",
+      "47",
+      "9R",
+      "9S",
+      "IC",
+      "UA",
+      "UF",
+      "UH",
+      "UK"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "UH",
+    "eto": []
+  },
+  {
+    "model": "G025M",
+    "feature_group": "electronics_interface",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "M",
+          "I"
+        ]
+      }
+    ],
+    "allowed": [
+      "42",
+      "43",
+      "46",
+      "47",
+      "9R",
+      "9S",
+      "IC",
+      "UA",
+      "UF",
+      "UH",
+      "UK"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "UK",
+    "eto": []
+  }
+]

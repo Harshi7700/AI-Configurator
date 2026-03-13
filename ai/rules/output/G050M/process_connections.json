@@ -1,0 +1,26 @@
+[
+  {
+    "model": "G050M",
+    "feature_group": "process_connections",
+    "conditions": [
+      {
+        "pre_selected_options": [
+          "I"
+        ]
+      }
+    ],
+    "allowed": [
+      "113",
+      "114",
+      "239",
+      "322",
+      "B04",
+      "E54",
+      "E55"
+    ],
+    "excluded": [],
+    "implies": [],
+    "default": "113",
+    "eto": []
+  }
+]

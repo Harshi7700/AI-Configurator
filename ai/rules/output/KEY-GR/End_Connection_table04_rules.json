@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "feature_group": "EndConnection-SeatMaterial",
+      "conditions": [
+        {
+          "end_connection": [ "W0", "L0" ],
+          "seat_material": {
+            "allowed": [ "E0", "N0", "N9", "F0", "E5", "H1", "E6", "N8", "P0", "EA" ]
+          }
+        },
+        {
+          "end_connection": [ "F0" ],
+          "seat_material": {
+            "allowed": [ "E0", "N0", "F0", "E5", "P0", "EA" ],
+            "excluded": [ "N9", "H1", "E6", "N8" ]
+          }
+        }
+      ]
+    }
+  ]
+}
